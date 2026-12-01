@@ -19,8 +19,8 @@ Faire évoluer l'architecture du TP3 (deux microservices reliés par des adresse
 |---|---|---|
 | `eureka-service` | 8761 | Annuaire des services (Eureka Server) |
 | `gateway-service` | 8888 | Passerelle, point d'entrée unique (Spring Cloud Gateway) |
-| `calcul-service` (instance 1) | 8081 | Les quatre calculs |
-| `calcul-service` (instance 2) | 8083 | Second exemplaire du même programme |
+| `calcul-service` (instance 1) | 8083 | Les quatre calculs |
+| `calcul-service` (instance 2) | 8084 | Second exemplaire du même programme |
 | `historique-service` | 8082 | Historique des opérations, appelle `calcul-service` via OpenFeign |
 
 ```
