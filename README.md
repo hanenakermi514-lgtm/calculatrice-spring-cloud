@@ -14,6 +14,7 @@ Faire évoluer l'architecture du TP3 (deux microservices reliés par des adresse
 3. Aucune répartition de charge → **OpenFeign + Spring Cloud LoadBalancer** (round robin).
 
 ## 2. Architecture réalisée
+Remarque : le port 8081 prévu dans l'énoncé étant occupé sur mon poste, l'instance 1 de calcul-service a été lancée sur le port 8083. Les URL et captures de ce rapport utilisent donc 8083 à la place de 8081.
 
 | Programme | Port | Rôle |
 |---|---|---|
@@ -24,8 +25,7 @@ Faire évoluer l'architecture du TP3 (deux microservices reliés par des adresse
 | `historique-service` | 8082 | Historique des opérations, appelle `calcul-service` via OpenFeign |
 
 ```
-Remarque : le port 8081 prévu dans l'énoncé étant occupé sur mon poste, l'instance 1 de calcul-service a été lancée sur le port 8083. Les URL et captures de ce rapport utilisent donc 8083 à la place de 8081.
-```
+
 calculatrice-spring-cloud/
 ├── pom.xml                  <- pom parent (packaging pom, regroupe les modules)
 ├── eureka-service/          <- partie B
